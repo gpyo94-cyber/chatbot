@@ -52,4 +52,4 @@ GitHub doesn't accept passwords — I made a token. My username is gpyo94-cyber,
 - print(model) at startup is a dashboard for developers, not a feature. I deleted it and the bot still worked.
 - print(messages) showed me the warehouse growing in real time — every note needs the right role label.
 - One-letter typos are fatal: 'assistent' got rejected by the server (BadRequestError), 'assistant' works.
-- Python errors point at my code; server errors point at what I sent.
+- Python errors point at my code; server errors point at what I sent. !
